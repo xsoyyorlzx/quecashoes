@@ -1,0 +1,112 @@
+:root {
+  /* Core Palette — Reah Company Aesthetic (#FFFFFF · #E3A494 · #5B3329 · #B9B4B4) */
+  --color-bg: #ffffff;
+  --color-surface: #faf5f3;
+  --color-surface-hover: #f4e8e4;
+  --color-surface-muted: #f7efec;
+
+  /* Text Hierarchy (Deep Espresso & Warm Taupe) */
+  --color-text: #5b3329;
+  --color-text-secondary: #7c564c;
+  --color-text-muted: #9e827a;
+  --color-taupe: #b9b4b4;
+
+  /* Brand Primary — Warm Dusty Rose / Blush Terracotta (#E3A494) */
+  --color-primary: #e3a494;
+  --color-primary-hover: #d68f7d;
+  --color-on-primary: #ffffff;
+
+  /* Deep Espresso Secondary Surface / Contrast Token */
+  --color-espresso: #5b3329;
+  --color-espresso-hover: #46251d;
+  --color-on-espresso: #ffffff;
+
+  /* Brand Accent & Soft Blush Surfaces */
+  --color-accent: #e3a494;
+  --color-accent-hover: #d68f7d;
+  --color-accent-soft: #fdf4f1;
+  --color-accent-border: rgb(227 164 148 / 0.42);
+  --color-accent-dark: #5b3329;
+
+  /* Borders & Dividers (Espresso tint scale) */
+  --color-border: rgb(91 51 41 / 0.18);
+  --color-border-subtle: rgb(91 51 41 / 0.1);
+  --color-border-strong: rgb(91 51 41 / 0.3);
+
+  /* Status & Channel Colors (Reah Company Semantic Tokens) */
+  --color-success: #3caf65;
+  --color-success-hover: #329957;
+  --color-danger: #cc4845;
+  --color-danger-soft: #fdf2f2;
+  --color-warning: #c09853;
+  --color-warning-soft: #fcf8ef;
+  --color-whatsapp: #4dc247;
+  --color-whatsapp-hover: #3fb039;
+
+  /* Typography — Open Sans Editorial */
+  --font-display: 'Open Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Open Sans', system-ui, -apple-system, sans-serif;
+
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 2rem;       /* 32px */
+  --text-4xl: 2.75rem;    /* 44px */
+
+  --leading-tight: 1.18;
+  --leading-snug: 1.32;
+  --leading-normal: 1.5;
+
+  --tracking-tight: -0.015em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.06em;
+  --tracking-wider: 0.1em;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+
+  /* Radii — Sharp Editorial Geometry */
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 2px;
+  --radius-xl: 4px;
+  --radius-full: 9999px;
+
+  /* Elevation & Shadows (Warm Espresso Tints) */
+  --shadow-xs: 0 1px 2px rgb(91 51 41 / 0.05);
+  --shadow-sm: 0 2px 8px rgb(91 51 41 / 0.07);
+  --shadow-md: 0 6px 20px rgb(91 51 41 / 0.09);
+  --shadow-lg: 0 14px 36px rgb(91 51 41 / 0.14);
+
+  /* Layout Dimensions */
+  --container-max: 1320px;
+  --container-pad: clamp(1rem, 3vw, 2rem);
+  --announcement-height: 0px;
+  --navbar-height: 76px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 360ms;
+
+  /* Layering */
+  --z-float: 35;
+  --z-sticky: 40;
+  --z-megamenu: 50;
+  --z-search-dropdown: 60;
+}

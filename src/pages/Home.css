@@ -1,0 +1,472 @@
+.qs-home {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  padding-block-end: var(--space-12);
+}
+
+/* =========================================================
+   1. HERO BANNER + SECONDARY BENEFITS BAR
+   ========================================================= */
+.qs-home-hero {
+  background-color: var(--color-surface);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.qs-home-hero__inner {
+  padding-block: clamp(2.5rem, 5vw, 4.25rem);
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: var(--space-10);
+  align-items: center;
+}
+
+.qs-home-hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-5);
+  min-inline-size: 0;
+}
+
+.qs-home-hero__title {
+  font-size: clamp(2.15rem, 4.4vw, 3.45rem);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  max-inline-size: 16ch;
+}
+
+.qs-home-hero__accent {
+  color: var(--color-accent);
+}
+
+.qs-home-hero__copy {
+  font-size: var(--text-lg);
+  color: var(--color-text-secondary);
+  max-inline-size: 48ch;
+  line-height: 1.55;
+}
+
+.qs-home-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.qs-home-hero__card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-md);
+  transition:
+    transform var(--duration-base) var(--ease-out),
+    box-shadow var(--duration-base) var(--ease-out);
+}
+
+.qs-home-hero__card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.qs-home-hero__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--color-surface);
+}
+
+.qs-home-hero__img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.qs-home-hero__card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block-start: var(--space-4);
+}
+
+.qs-home-hero__card-brand {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-text-muted);
+}
+
+.qs-home-hero__card-name {
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.qs-home-hero__card-prices {
+  text-align: end;
+  flex-shrink: 0;
+}
+
+.qs-home-hero__card-transfer {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  color: var(--color-accent);
+}
+
+.qs-home-hero__card-list {
+  display: block;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* Secondary Benefits Bar */
+.qs-home-benefits {
+  background-color: var(--color-bg);
+  border-block-start: 1px solid var(--color-border);
+}
+
+.qs-home-benefits__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  padding-block: var(--space-4);
+}
+
+.qs-home-benefits__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+}
+
+.qs-home-benefits__icon {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 40px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.qs-home-benefits__icon--accent {
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+
+.qs-home-benefits__title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.qs-home-benefits__sub {
+  display: block;
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+/* =========================================================
+   SHARED SECTION HEADERS & GRIDS
+   ========================================================= */
+.qs-home-section__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-block-end: var(--space-6);
+}
+
+.qs-home-section__eyebrow {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-accent);
+  margin-block-end: 0.35rem;
+}
+
+.qs-home-section__title {
+  font-size: clamp(1.45rem, 2.6vw, 2rem);
+  font-weight: 800;
+}
+
+.qs-home-section__controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.qs-home-section__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.qs-home-section__link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.qs-home-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+/* =========================================================
+   2. VISUAL CATEGORIES CAROUSEL / GRID (mayorista_portadas)
+   ========================================================= */
+.qs-carousel-btn {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 36px;
+  block-size: 36px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out);
+}
+
+.qs-carousel-btn:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.qs-visual-cats {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(200px, 1fr);
+  gap: var(--space-4);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-block-end: var(--space-2);
+}
+
+.qs-visual-cats::-webkit-scrollbar {
+  display: none;
+}
+
+.qs-visual-cat {
+  position: relative;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  transition:
+    transform var(--duration-base) var(--ease-out),
+    border-color var(--duration-base) var(--ease-out);
+}
+
+.qs-visual-cat:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-primary);
+}
+
+.qs-visual-cat__img {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  transition: transform var(--duration-slow) var(--ease-out);
+}
+
+.qs-visual-cat:hover .qs-visual-cat__img {
+  transform: scale(1.06);
+}
+
+.qs-visual-cat__fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, #5b3329 0%, #8c5345 55%, #e3a494 100%);
+  color: rgb(255 255 255 / 0.18);
+  font-family: var(--font-display);
+  font-size: 4.5rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  user-select: none;
+}
+
+.qs-visual-cat__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgb(91 51 41 / 0.8) 0%,
+    rgb(91 51 41 / 0.24) 48%,
+    rgb(91 51 41 / 0.04) 100%
+  );
+}
+
+.qs-visual-cat__info {
+  position: relative;
+  z-index: 2;
+  padding: var(--space-4);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.qs-visual-cat__name {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.qs-visual-cat__sub {
+  font-size: var(--text-xs);
+  color: rgb(255 255 255 / 0.78);
+}
+
+/* =========================================================
+   3. OUTLET / LAST UNITS EDITORIAL BLOCK
+   ========================================================= */
+.qs-home-outlet {
+  background-color: var(--color-surface);
+  border-block: 1px solid var(--color-border);
+  padding-block: var(--space-12);
+}
+
+.qs-home-outlet__badge {
+  margin-block-end: var(--space-2);
+}
+
+/* =========================================================
+   4. TRUST STRIP BEFORE FOOTER (LINEAR ICONS)
+   ========================================================= */
+.qs-home-trust {
+  padding-block: var(--space-8);
+  border-block-start: 1px solid var(--color-border);
+}
+
+.qs-home-trust__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+
+.qs-home-trust__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.qs-home-trust__icon {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 52px;
+  block-size: 52px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.qs-home-trust__icon--accent {
+  background-color: var(--color-accent-soft);
+  border-color: var(--color-accent-border);
+  color: var(--color-accent);
+}
+
+.qs-home-trust__title {
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.qs-home-trust__copy {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  max-inline-size: 32ch;
+  line-height: 1.5;
+}
+
+.qs-home-trust__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--text-xs);
+  font-weight: 800;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.qs-home-trust__cta:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* =========================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================= */
+@media (max-width: 1120px) {
+  .qs-home-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .qs-home-hero__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .qs-home-benefits__grid,
+  .qs-home-trust__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .qs-home-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .qs-home-grid {
+    gap: var(--space-3);
+  }
+
+  .qs-visual-cats {
+    grid-auto-columns: minmax(168px, 68%);
+  }
+}

@@ -1,0 +1,20 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  VITE_SUPPLIER_USE_PROXY = "true"
+
+[[redirects]]
+  from = "/api/supplier/*"
+  to = "https://qvtgjgbvyxmmlczhejxn.supabase.co/rest/v1/:splat"
+  status = 200
+  force = true
+  [redirects.headers]
+    Origin = "https://catalogozapatillas.netlify.app"
+    Referer = "https://catalogozapatillas.netlify.app/"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

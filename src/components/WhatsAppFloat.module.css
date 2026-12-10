@@ -1,0 +1,151 @@
+.container {
+  position: fixed;
+  inset-inline-end: var(--space-5);
+  inset-block-end: var(--space-5);
+  z-index: var(--z-float);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.55rem;
+}
+
+/* Optional Tooltip */
+.tooltip {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-inline-size: 250px;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  line-height: 1.35;
+  animation: tooltipFadeIn var(--duration-base) var(--ease-out);
+}
+
+.tooltip::after {
+  content: '';
+  position: absolute;
+  inset-block-end: -6px;
+  inset-inline-end: 20px;
+  inline-size: 10px;
+  block-size: 10px;
+  background-color: var(--color-bg);
+  border-inline-end: 1px solid var(--color-border);
+  border-block-end: 1px solid var(--color-border);
+  transform: rotate(45deg);
+}
+
+.tooltipClose {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 20px;
+  block-size: 20px;
+  border-radius: var(--radius-full);
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.tooltipClose:hover {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+@keyframes tooltipFadeIn {
+  from {
+    opacity: 0;
+    translate: 0 6px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* Floating WhatsApp Button with Subtle Pulse */
+.floating {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-block-size: 50px;
+  padding: 0 1.15rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-whatsapp);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  box-shadow: var(--shadow-lg);
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    transform var(--duration-fast) var(--ease-out);
+}
+
+.floating::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-color: var(--color-whatsapp);
+  opacity: 0;
+  z-index: -1;
+  animation: waPulse 2.8s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+@keyframes waPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.42;
+  }
+  70% {
+    transform: scale(1.22);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.22);
+    opacity: 0;
+  }
+}
+
+.floating:hover {
+  background-color: var(--color-whatsapp-hover);
+  transform: translateY(-2px);
+}
+
+.label {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .container {
+    inset-inline-end: var(--space-4);
+    inset-block-end: var(--space-4);
+  }
+
+  .tooltip {
+    display: none;
+  }
+
+  .floating {
+    inline-size: 54px;
+    block-size: 54px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .label {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating::before {
+    animation: none;
+  }
+}
